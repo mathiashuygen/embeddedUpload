@@ -1,0 +1,12 @@
+/managed_components
+/build
+.cache/
+sdkconfig.*
+dependencies.*
+partitions.csv
+sdkconfig
+__pycache__ 
+tfvenv/
+venv/
+data/
+tfenv/
